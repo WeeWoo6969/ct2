@@ -3,7 +3,7 @@
  * @returns {boolean} - Итог проверки
  * @description Проверка слова на палиндром
  */
-  export function isPalindrome(word) {
+export function isPalindrome(word) {
   let result = "";
   if (word === null) {
     throw new Error("Пользователь отменил ввод");
@@ -41,7 +41,7 @@
   if (word.length === 1) {
     result = word + " - не палиндром";
   }*/
- let wordLowered = word.toLowerCase();
+  let wordLowered = word.toLowerCase();
   let count1 = 0;
   let count2 = wordLowered.length - 1;
   let isPal = true;
@@ -61,4 +61,3 @@
 
   return word + (isPal ? " - палиндром" : " - не палиндром");
 }
-   

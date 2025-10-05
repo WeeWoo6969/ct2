@@ -20,8 +20,7 @@ export function processWord(word, ignoredCharacted) {
   }
 
   // TODO
- 
-  
+
   /**let result = "";
   for (let ix = 0; ix < word.length + 1; ix++) {
     if (word[ix].toLowerCase !== ignoredCharacted.toLowerCase) {
@@ -29,15 +28,13 @@ export function processWord(word, ignoredCharacted) {
     }
   } */
 
-  for(let ix =0; ix<word.length; ix++){
-    if(word[ix].toLowerCase()!==ignoredCharacted.toLowerCase()){
-      result +=word[ix];
+  for (let ix = 0; ix < word.length; ix++) {
+    if (word[ix].toLowerCase() !== ignoredCharacted.toLowerCase()) {
+      result += word[ix];
     }
   }
-  
-  
 
   // TODO
 
   return result;
-  }
+}
